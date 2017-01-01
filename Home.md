@@ -5,7 +5,7 @@ What is Domnibus you ask? “Domnibus” is a portmanteau of “domino” and �
 When most people first hear you do “domino tricks”, what do they think? Quite often they imagine a line of dominoes on their end and tipping one causes the rest to fall over in a cascading fashion. While that is it in part, the art of dominoes is so much more! Domino toppling has been growing for several years which is evident from regular uploads on YouTube. They often showcase elaborate setups with a plethora of tricks and 3d structures. However, resources for learning these are hard to find. There are tutorials on YouTube, but it’s hard to find a trick if you don’t know the name if there even is one.
 
 Here is a selection of tricks to browse through
-![All Tricks Submenu](https://github.com/SamuelFarinas/Domnibus/blob/gh-pages/Screenshots/all_tricks.png?raw=true)
+![All Tricks Submenu](https://github.com/SamuelFarinas/Domnibus-Wiki/blob/master/Screenshots/all_tricks.png?raw=true)
 
 Looking for a trick that can help you deal with an intersecting path? Filter for that specific type!
 ![Expanded menu](https://github.com/SamuelFarinas/Domnibus/blob/gh-pages/Screenshots/expanded_tp.png?raw=true)
